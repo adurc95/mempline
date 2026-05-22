@@ -751,7 +751,7 @@ class CentralityGraphGenerator:
     def create_graph(self, threshold=0.8, save_path=None, compute_metrics=None):
         self.logger.info(f"Creating centrality graph with threshold {threshold}")
         # start GPU monitor
-        #print("starting gpu monitor for create_graph")
+        print("starting gpu monitor for create_graph")
         gpu_monitor = GPUUtilMonitor()
         gpu_monitor.start()
 
@@ -1583,7 +1583,7 @@ def main():
 
 
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        folder_path = "C:/Users/user/PycharmProjects/memoline/test_album/album"
+        folder_path = "C:/Users/user/PycharmProjects/memoline/test_album/saba album"
         analyzer = ImageAnalyzer(folder_path)
         analyzer.timestamp = timestamp
         analyzer.storage = ResultStorageParquet(timestamp)
